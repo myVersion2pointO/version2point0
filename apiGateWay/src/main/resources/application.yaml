@@ -1,0 +1,63 @@
+spring:
+  application:
+    name: api-gateway
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  cloud:
+    gateway:
+      routes:
+
+        # ✅ Auth Service Route (FIRST recommended)
+        - id: auth-service
+          uri: lb://auth-service
+          predicates:
+            - Path=/auth/**
+
+        # Product Service Route
+        - id: product-service
+          uri: lb://product-service
+          predicates:
+            - Path=/api/product/**
+
+        # Order Service Route
+        - id: order-service
+          uri: lb://order-service
+          predicates:
+            - Path=/api/order/**
+
+        # Discovery Service Route
+        - id: discovery-service
+          uri: lb://discovery-service
+          predicates:
+            - Path=/eureka/web/**
+
+server:
+  port: 8084
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+logging:
+  level:
+    root: INFO
+
+    # 🔥 Security logs
+    org.springframework.security: DEBUG
+
+    # 🔥 Gateway logs
+    org.springframework.cloud.gateway: TRACE
+
+    # 🔥 Route matching
+    org.springframework.cloud.gateway.handler.RoutePredicateHandlerMapping: TRACE
+
+    # 🔥 Filters
+    org.springframework.cloud.gateway.filter: TRACE
+
+    # 🔥 Netty
+    reactor.netty: DEBUG

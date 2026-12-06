@@ -1,0 +1,6 @@
+com\apiGateWay\config\JwtUtil.class
+com\apiGateWay\config\JwtFilter.class
+com\apiGateWay\ApiGateWayApplication.class
+com\apiGateWay\config\RedisConfig.class
+org\microservicesNew\Main.class
+com\apiGateWay\config\SecurityConfig.class

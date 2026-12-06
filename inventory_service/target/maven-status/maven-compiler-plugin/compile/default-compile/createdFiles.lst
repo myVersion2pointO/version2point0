@@ -1,0 +1,7 @@
+com\inventoryService\service\InventoryService.class
+com\inventoryService\InventoryServiceApplication.class
+com\inventoryService\model\Inventory.class
+com\inventoryService\repository\InventoryRepository.class
+com\inventoryService\dto\InventoryResponse$InventoryResponseBuilder.class
+com\inventoryService\dto\InventoryResponse.class
+com\inventoryService\controller\InventoryController.class

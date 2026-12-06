@@ -1,0 +1,11 @@
+com\orderService\config\WebClientConfig.class
+com\orderService\dto\InventoryResponse$InventoryResponseBuilder.class
+com\orderService\service\OrderService.class
+com\orderService\model\OrderLineItems.class
+com\orderService\dto\InventoryResponse.class
+com\orderService\repository\OrderRepository.class
+com\orderService\dto\OrderLineItemsDto.class
+com\orderService\OrderServiceApplication.class
+com\orderService\dto\OrderRequest.class
+com\orderService\model\Order.class
+com\orderService\controller\OrderController.class
