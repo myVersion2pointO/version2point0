@@ -24,7 +24,7 @@ public class AuthController {
 
     @PostMapping("/login")
     public ResponseEntity<?> login(@RequestBody AuthRequest request) {
-
+    System.out.println("enters into the login");
         if ("admin".equals(request.getUsername()) &&
                 "password".equals(request.getPassword())) {
 
